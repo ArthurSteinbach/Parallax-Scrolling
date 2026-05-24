@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: Compilar Projeto OpenGL",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "${workspaceFolder}\\M4_Atividade.cpp",
+                "${workspaceFolder}\\Dependencies\\GLAD\\src\\glad.c",
+                "${workspaceFolder}\\Common\\stb_image.cpp",
+                "-I${workspaceFolder}\\Dependencies\\GLAD\\include",
+                "-I${workspaceFolder}\\Dependencies\\glfw-3.4.bin.WIN64\\include",
+                "-I${workspaceFolder}\\Dependencies\\glm",
+                "-I${workspaceFolder}\\Common\\include",
+                "-I${workspaceFolder}\\Common",
+                "-L${workspaceFolder}\\Dependencies\\glfw-3.4.bin.WIN64\\lib-mingw-w64",
+                "-lglfw3dll",
+                "-lopengl32",
+                "-o",
+                "${workspaceFolder}\\M4_Atividade.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Tarefa configurada para compilar todas as dependências (GLAD, GLFW, GLM, STB)."
+        }
+    ]
+}
